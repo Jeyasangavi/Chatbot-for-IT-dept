@@ -1,0 +1,57 @@
+[
+    {
+        "user_email": "kamalika@ssn.edu.in",
+        "timestamp": "2025-04-12 06:15:00",
+        "rating": 4,
+        "comments": "ok"
+    },
+    {
+        "user_email": "kamalika@ssn.edu.in",
+        "timestamp": "2025-04-25 03:57:53",
+        "rating": 2,
+        "comments": "",
+        "question": ""
+    },
+    {
+        "user_email": "kamalika@ssn.edu.in",
+        "timestamp": "2025-04-25 04:00:35",
+        "rating": 1,
+        "comments": "",
+        "question": ""
+    },
+    {
+        "user_email": "kamalika@ssn.edu.in",
+        "timestamp": "2025-04-25 04:00:41",
+        "rating": 3,
+        "comments": "",
+        "question": ""
+    },
+    {
+        "user_email": "kamalika@ssn.edu.in",
+        "timestamp": "2025-04-25 04:00:46",
+        "rating": 5,
+        "comments": "",
+        "question": ""
+    },
+    {
+        "user_email": "karim@ssn.edu.in",
+        "timestamp": "2025-04-25 04:02:30",
+        "rating": 4,
+        "comments": "Fast reply",
+        "question": ""
+    },
+    {
+        "user_email": "kamalika@ssn.edu.in",
+        "timestamp": "2025-04-25 08:58:37",
+        "rating": 4,
+        "comments": "good",
+        "question": ""
+    },
+    {
+        "user_email": "kamalika@ssn.edu.in",
+        "timestamp": "2025-04-25 20:22:12",
+        "rating": 5,
+        "comments": "best",
+        "question": ""
+    }
+]
